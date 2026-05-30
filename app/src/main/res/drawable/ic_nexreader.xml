@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Book shape -->
+    <path
+        android:fillColor="#7C5CFC"
+        android:pathData="M9,8h30v32H9z" />
+    <!-- Page -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M12,11h24v26H12z" />
+    <!-- Letter N -->
+    <path
+        android:strokeColor="#7C5CFC"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M17,23L17,17L24,23L24,17L31,23" />
+    <!-- Lines -->
+    <path
+        android:strokeColor="#4ECDC4"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M17,28L31,28" />
+    <path
+        android:strokeColor="#4ECDC4"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M17,32L27,32" />
+</vector>
